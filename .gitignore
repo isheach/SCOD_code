@@ -1,0 +1,33 @@
+# 数据集和实验结果默认不进 git
+data/*
+!data/.gitkeep
+results/*
+!results/.gitkeep
+analyze/*
+!analyze/.gitkeep
+summary.xlsx
+workspace_*/
+test_task_address/
+runner_list/
+task_list/
+
+# Python 副产物
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# 编辑器 / 操作系统
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+replay_pid*.log

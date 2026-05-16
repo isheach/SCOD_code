@@ -1,0 +1,17 @@
+numpy
+pandas
+scipy
+torch
+numba
+pyod
+PyNomaly
+liac-arff
+openpyxl
+tqdm
+scikit-learn
+
+# 可选: pynvml 用于 GPU 显存自适应分块 (没装也能跑, 会回退到 torch.cuda 自带 API)
+# pynvml
+
+# 可选: 仅当用 RLOCI/RINFLO/RNOF 这些 R baseline 时才需要
+# rpy2

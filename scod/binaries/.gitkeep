@@ -1,0 +1,4 @@
+# 把 ELKI 的 jar 文件放到这里, 例如:
+#   scod/binaries/elki-0.8.0.jar
+# 仅在使用 JavaKmeans / JavaKmeansMM / JavaEMOutlier / JavaSilhouette 时需要.
+# 下载: https://elki-project.github.io/releases/
